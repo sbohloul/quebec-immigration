@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.quebec.ca)",
+      "Bash(pip3 show *)",
+      "Bash(pip3 install *)",
+      "Bash(python3 *)",
+      "Bash(pip install *)",
+      "Bash(curl -s http://localhost:8501)",
+      "WebFetch(domain:www.canada.ca)",
+      "WebFetch(domain:noc.esdc.gc.ca)",
+      "Bash(python *)",
+      "Bash(git reset *)",
+      "Bash(gh *)",
+      "Bash(git init *)",
+      "Bash(git config *)",
+      "Bash(git add *)",
+      "Bash(git commit -m 'Initial commit: Quebec PSTQ dashboard with GitHub Pages automation *)"
+    ]
+  }
+}

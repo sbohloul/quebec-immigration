@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quebec PSTQ — Invitation Draw Results</title>
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #1f2937;
+            background: linear-gradient(135deg, #f5f7fa 0%, #f9fafb 100%);
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+            padding: 40px;
+        }
+        header {
+            border-bottom: 2px solid #f3f4f6;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+        }
+        h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+            color: #1f2937;
+        }
+        .subtitle {
+            font-size: 14px;
+            color: #6b7280;
+        }
+        .last-updated {
+            background: #eff6ff;
+            border-left: 4px solid #3b82f6;
+            padding: 12px 16px;
+            border-radius: 4px;
+            font-size: 13px;
+            color: #1e40af;
+            margin-top: 10px;
+        }
+        h2 {
+            font-size: 24px;
+            margin: 30px 0 20px 0;
+            color: #1f2937;
+        }
+        h3 {
+            font-size: 18px;
+            margin: 20px 0 15px 0;
+            color: #374151;
+        }
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        .data-table th {
+            background: #f3f4f6;
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+            color: #374151;
+            border-bottom: 2px solid #e5e7eb;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .data-table td {
+            padding: 12px;
+            border-bottom: 1px solid #f3f4f6;
+            font-size: 14px;
+        }
+        .data-table tr:hover {
+            background: #f9fafb;
+        }
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #f3f4f6;
+            font-size: 12px;
+            color: #6b7280;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍁 Quebec PSTQ — Invitation Draw Results</h1>
+            <p class="subtitle">Programme de sélection des travailleurs qualifiés (Skilled Worker Selection Program)</p>
+            <div class="last-updated">Last updated: 2026-06-20 03:02 UTC</div>
+        </header>
+
+        <h2>Tracked Occupations</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin: 20px 0;">
+
+            <div style="border: 2px solid #10b981; padding: 15px; border-radius: 8px; background-color: #f0fdf4;">
+                <h3 style="margin: 0 0 8px 0; color: #059669;">Carpenters</h3>
+                <p style="margin: 0 0 10px 0; font-size: 13px; color: #666;">Carpenters and joiners · NOC 72310 · TEER 2 · Stream 1</p>
+                <div style="background: white; padding: 10px; border-radius: 5px; font-size: 13px;">
+                    <strong>Last seen:</strong> 2026-06-04<br/>
+                    <strong>Stream:</strong> S1 · <strong>Score:</strong> 379 · <strong>Invites:</strong> —<br/>
+                    <strong>Draws:</strong> 17 this year
+                </div>
+            </div>
+            
+
+            <div style="border: 2px solid #10b981; padding: 15px; border-radius: 8px; background-color: #f0fdf4;">
+                <h3 style="margin: 0 0 8px 0; color: #059669;">Construction Helpers</h3>
+                <p style="margin: 0 0 10px 0; font-size: 13px; color: #666;">Construction trades helpers and labourers · NOC 75110 · TEER 5 · Stream 2</p>
+                <div style="background: white; padding: 10px; border-radius: 5px; font-size: 13px;">
+                    <strong>Last seen:</strong> 2026-06-04<br/>
+                    <strong>Stream:</strong> S1 · <strong>Score:</strong> 692 · <strong>Invites:</strong> —<br/>
+                    <strong>Draws:</strong> 13 this year
+                </div>
+            </div>
+            
+
+            <div style="border: 2px solid #10b981; padding: 15px; border-radius: 8px; background-color: #f0fdf4;">
+                <h3 style="margin: 0 0 8px 0; color: #059669;">Daycare Workers</h3>
+                <p style="margin: 0 0 10px 0; font-size: 13px; color: #666;">Early childhood educators (NOC 42202, TEER 2, Stream 1) · Home child care providers (NOC 44100, TEER 4, Stream 2)</p>
+                <div style="background: white; padding: 10px; border-radius: 5px; font-size: 13px;">
+                    <strong>Last seen:</strong> 2026-06-04<br/>
+                    <strong>Stream:</strong> S1 · <strong>Score:</strong> 677 · <strong>Invites:</strong> 1094<br/>
+                    <strong>Draws:</strong> 19 this year
+                </div>
+            </div>
+            
+</div>
+
+
+        <h2>Draw Analysis</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; margin: 20px 0;">
+
+        <div style="background: white; border: 1px solid #e5e7eb; padding: 15px; border-radius: 8px; box-shadow: 0 1px 2px rgba(0,0,0,0.05);">
+            <div style="font-size: 12px; color: #6b7280; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px;">Latest Draw Date</div>
+            <div style="font-size: 28px; font-weight: bold; color: #1f2937;">Jun 04, 2026</div>
+        </div>
+        
+        <div style="background: white; border: 1px solid #e5e7eb; padding: 15px; border-radius: 8px; box-shadow: 0 1px 2px rgba(0,0,0,0.05);">
+            <div style="font-size: 12px; color: #6b7280; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px;">Min Score</div>
+            <div style="font-size: 28px; font-weight: bold; color: #1f2937;">677.0</div>
+        </div>
+        
+        <div style="background: white; border: 1px solid #e5e7eb; padding: 15px; border-radius: 8px; box-shadow: 0 1px 2px rgba(0,0,0,0.05);">
+            <div style="font-size: 12px; color: #6b7280; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px;">Invitations</div>
+            <div style="font-size: 28px; font-weight: bold; color: #1f2937;">1,094.0</div>
+        </div>
+        
+        <div style="background: white; border: 1px solid #e5e7eb; padding: 15px; border-radius: 8px; box-shadow: 0 1px 2px rgba(0,0,0,0.05);">
+            <div style="font-size: 12px; color: #6b7280; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px;">Total Rounds</div>
+            <div style="font-size: 28px; font-weight: bold; color: #1f2937;">63</div>
+        </div>
+        </div>
+<html>
+<head><meta charset="utf-8" /></head>
+<body>
+    <div style="height:400px; width:100%;">                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.6.0.min.js" integrity="sha256-QaOVwtVY0T02VaHrr6pnoHLCwayMJp4O5n4YyaE3rJk=" crossorigin="anonymous"></script>                <div id="chart_score_trend" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("chart_score_trend")) {                    Plotly.newPlot(                        "chart_score_trend",                        [{"line":{"width":2},"marker":{"size":8},"mode":"lines+markers","name":"Stream 1 \u2014 Highly Qualified","x":["2026-01-29T00:00:00.000000","2026-02-26T00:00:00.000000","2026-03-19T00:00:00.000000","2026-04-30T00:00:00.000000","2026-06-04T00:00:00.000000"],"y":{"dtype":"f8","bdata":"AAAAAABwiEAAAAAAACiHQAAAAAAAcIZAAAAAAABghkAAAAAAACiFQA=="},"type":"scatter"},{"line":{"width":2},"marker":{"size":8},"mode":"lines+markers","name":"Stream 2 \u2014 Intermediate & Manual","x":["2026-01-29T00:00:00.000000","2026-02-26T00:00:00.000000","2026-03-19T00:00:00.000000","2026-04-30T00:00:00.000000","2026-06-04T00:00:00.000000"],"y":{"dtype":"f8","bdata":"AAAAAAAAiUAAAAAAAKCHQAAAAAAAOIVAAAAAAACghEAAAAAAAICDQA=="},"type":"scatter"},{"line":{"width":2},"marker":{"size":8},"mode":"lines+markers","name":"Stream 3 \u2014 Regulated Professions","x":["2026-01-29T00:00:00.000000","2026-02-26T00:00:00.000000","2026-03-19T00:00:00.000000","2026-04-30T00:00:00.000000","2026-06-04T00:00:00.000000"],"y":{"dtype":"f8","bdata":"AAAAAABoiEAAAAAAANCGQAAAAAAAAIVAAAAAAADAg0AAAAAAAJCBQA=="},"type":"scatter"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergl"}],"scattermapbox":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermapbox"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"geo":{"bgcolor":"white","lakecolor":"white","landcolor":"white","showlakes":true,"showland":true,"subunitcolor":"#C8D4E3"},"hoverlabel":{"align":"left"},"hovermode":"closest","mapbox":{"style":"light"},"paper_bgcolor":"white","plot_bgcolor":"white","polar":{"angularaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""},"bgcolor":"white","radialaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"yaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"zaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"ternary":{"aaxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"baxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"bgcolor":"white","caxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""}},"title":{"x":0.05},"xaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2}}},"legend":{"yanchor":"top","y":0.99,"xanchor":"left","x":0.01},"title":{"text":"Minimum Score Trend \u2014 2026"},"xaxis":{"title":{"text":"Draw Date"}},"yaxis":{"title":{"text":"Minimum Score"}},"hovermode":"x unified","height":400,"showlegend":true},                        {"responsive": true}                    )                };            </script>        </div>
+</body>
+</html>
+<h3 style="margin-top: 30px;">Draw Records</h3>
+<table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Date</th>
+      <th>Stream</th>
+      <th>Exercise</th>
+      <th>Invitations</th>
+      <th>Min Score</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2026-06-04</td>
+      <td>Stream 1 — Highly Qualified</td>
+      <td>1</td>
+      <td>1094.0</td>
+      <td>677.0</td>
+    </tr>
+    <tr>
+      <td>2026-06-04</td>
+      <td>Stream 1 — Highly Qualified</td>
+      <td>2</td>
+      <td>NaN</td>
+      <td>379.0</td>
+    </tr>
+    <tr>
+      <td>2026-06-04</td>
+      <td>Stream 1 — Highly Qualified</td>
+      <td>3</td>
+      <td>NaN</td>
+      <td>666.0</td>
+    </tr>
+    <tr>
+      <td>2026-06-04</td>
+      <td>Stream 1 — Highly Qualified</td>
+      <td>4</td>
+      <td>NaN</td>
+      <td>692.0</td>
+    </tr>
+    <tr>
+      <td>2026-06-04</td>
+      <td>Stream 2 — Intermediate &amp; Manual</td>
+      <td>1</td>
+      <td>756.0</td>
+      <td>624.0</td>
+    </tr>
+    <tr>
+      <td>2026-06-04</td>
+      <td>Stream 2 — Intermediate &amp; Manual</td>
+      <td>2</td>
+      <td>NaN</td>
+      <td>330.0</td>
+    </tr>
+    <tr>
+      <td>2026-06-04</td>
+      <td>Stream 2 — Intermediate &amp; Manual</td>
+      <td>3</td>
+      <td>NaN</td>
+      <td>653.0</td>
+    </tr>
+    <tr>
+      <td>2026-06-04</td>
+      <td>Stream 2 — Intermediate &amp; Manual</td>
+      <td>4</td>
+      <td>NaN</td>
+      <td>652.0</td>
+    </tr>
+    <tr>
+      <td>2026-06-04</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>1</td>
+      <td>677.0</td>
+      <td>562.0</td>
+    </tr>
+    <tr>
+      <td>2026-06-04</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>2</td>
+      <td>NaN</td>
+      <td>275.0</td>
+    </tr>
+    <tr>
+      <td>2026-06-04</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>3</td>
+      <td>NaN</td>
+      <td>556.0</td>
+    </tr>
+    <tr>
+      <td>2026-06-04</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>4</td>
+      <td>NaN</td>
+      <td>580.0</td>
+    </tr>
+    <tr>
+      <td>2026-06-04</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>5</td>
+      <td>NaN</td>
+      <td>637.0</td>
+    </tr>
+    <tr>
+      <td>2026-06-04</td>
+      <td>Stream 4 — Exceptional Talent</td>
+      <td>1</td>
+      <td>22.0</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>2026-06-04</td>
+      <td>Stream 4 — Exceptional Talent</td>
+      <td>2</td>
+      <td>16.0</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>2026-04-30</td>
+      <td>Stream 1 — Highly Qualified</td>
+      <td>1</td>
+      <td>983.0</td>
+      <td>716.0</td>
+    </tr>
+    <tr>
+      <td>2026-04-30</td>
+      <td>Stream 1 — Highly Qualified</td>
+      <td>2</td>
+      <td>NaN</td>
+      <td>571.0</td>
+    </tr>
+    <tr>
+      <td>2026-04-30</td>
+      <td>Stream 1 — Highly Qualified</td>
+      <td>3</td>
+      <td>NaN</td>
+      <td>704.0</td>
+    </tr>
+    <tr>
+      <td>2026-04-30</td>
+      <td>Stream 2 — Intermediate &amp; Manual</td>
+      <td>1</td>
+      <td>506.0</td>
+      <td>660.0</td>
+    </tr>
+    <tr>
+      <td>2026-04-30</td>
+      <td>Stream 2 — Intermediate &amp; Manual</td>
+      <td>2</td>
+      <td>NaN</td>
+      <td>494.0</td>
+    </tr>
+    <tr>
+      <td>2026-04-30</td>
+      <td>Stream 2 — Intermediate &amp; Manual</td>
+      <td>3</td>
+      <td>NaN</td>
+      <td>660.0</td>
+    </tr>
+    <tr>
+      <td>2026-04-30</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>1</td>
+      <td>1058.0</td>
+      <td>632.0</td>
+    </tr>
+    <tr>
+      <td>2026-04-30</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>2</td>
+      <td>NaN</td>
+      <td>495.0</td>
+    </tr>
+    <tr>
+      <td>2026-04-30</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>3</td>
+      <td>NaN</td>
+      <td>382.0</td>
+    </tr>
+    <tr>
+      <td>2026-04-30</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>4</td>
+      <td>NaN</td>
+      <td>625.0</td>
+    </tr>
+    <tr>
+      <td>2026-04-30</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>5</td>
+      <td>NaN</td>
+      <td>728.0</td>
+    </tr>
+    <tr>
+      <td>2026-04-30</td>
+      <td>Stream 4 — Exceptional Talent</td>
+      <td>1</td>
+      <td>8.0</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>2026-03-19</td>
+      <td>Stream 1 — Highly Qualified</td>
+      <td>1</td>
+      <td>893.0</td>
+      <td>718.0</td>
+    </tr>
+    <tr>
+      <td>2026-03-19</td>
+      <td>Stream 1 — Highly Qualified</td>
+      <td>2</td>
+      <td>NaN</td>
+      <td>588.0</td>
+    </tr>
+    <tr>
+      <td>2026-03-19</td>
+      <td>Stream 1 — Highly Qualified</td>
+      <td>3</td>
+      <td>NaN</td>
+      <td>709.0</td>
+    </tr>
+    <tr>
+      <td>2026-03-19</td>
+      <td>Stream 2 — Intermediate &amp; Manual</td>
+      <td>1</td>
+      <td>509.0</td>
+      <td>679.0</td>
+    </tr>
+    <tr>
+      <td>2026-03-19</td>
+      <td>Stream 2 — Intermediate &amp; Manual</td>
+      <td>2</td>
+      <td>NaN</td>
+      <td>505.0</td>
+    </tr>
+    <tr>
+      <td>2026-03-19</td>
+      <td>Stream 2 — Intermediate &amp; Manual</td>
+      <td>3</td>
+      <td>NaN</td>
+      <td>662.0</td>
+    </tr>
+    <tr>
+      <td>2026-03-19</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>1</td>
+      <td>1118.0</td>
+      <td>672.0</td>
+    </tr>
+    <tr>
+      <td>2026-03-19</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>2</td>
+      <td>NaN</td>
+      <td>563.0</td>
+    </tr>
+    <tr>
+      <td>2026-03-19</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>3</td>
+      <td>NaN</td>
+      <td>397.0</td>
+    </tr>
+    <tr>
+      <td>2026-03-19</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>4</td>
+      <td>NaN</td>
+      <td>651.0</td>
+    </tr>
+    <tr>
+      <td>2026-03-19</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>5</td>
+      <td>NaN</td>
+      <td>740.0</td>
+    </tr>
+    <tr>
+      <td>2026-03-19</td>
+      <td>Stream 4 — Exceptional Talent</td>
+      <td>1</td>
+      <td>2.0</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>2026-02-26</td>
+      <td>Stream 1 — Highly Qualified</td>
+      <td>1</td>
+      <td>907.0</td>
+      <td>741.0</td>
+    </tr>
+    <tr>
+      <td>2026-02-26</td>
+      <td>Stream 1 — Highly Qualified</td>
+      <td>2</td>
+      <td>NaN</td>
+      <td>627.0</td>
+    </tr>
+    <tr>
+      <td>2026-02-26</td>
+      <td>Stream 1 — Highly Qualified</td>
+      <td>3</td>
+      <td>NaN</td>
+      <td>722.0</td>
+    </tr>
+    <tr>
+      <td>2026-02-26</td>
+      <td>Stream 2 — Intermediate &amp; Manual</td>
+      <td>1</td>
+      <td>495.0</td>
+      <td>756.0</td>
+    </tr>
+    <tr>
+      <td>2026-02-26</td>
+      <td>Stream 2 — Intermediate &amp; Manual</td>
+      <td>2</td>
+      <td>NaN</td>
+      <td>562.0</td>
+    </tr>
+    <tr>
+      <td>2026-02-26</td>
+      <td>Stream 2 — Intermediate &amp; Manual</td>
+      <td>3</td>
+      <td>NaN</td>
+      <td>688.0</td>
+    </tr>
+    <tr>
+      <td>2026-02-26</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>1</td>
+      <td>1141.0</td>
+      <td>730.0</td>
+    </tr>
+    <tr>
+      <td>2026-02-26</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>2</td>
+      <td>NaN</td>
+      <td>632.0</td>
+    </tr>
+    <tr>
+      <td>2026-02-26</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>3</td>
+      <td>NaN</td>
+      <td>452.0</td>
+    </tr>
+    <tr>
+      <td>2026-02-26</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>4</td>
+      <td>NaN</td>
+      <td>693.0</td>
+    </tr>
+    <tr>
+      <td>2026-02-26</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>5</td>
+      <td>NaN</td>
+      <td>774.0</td>
+    </tr>
+    <tr>
+      <td>2026-02-26</td>
+      <td>Stream 4 — Exceptional Talent</td>
+      <td>1</td>
+      <td>6.0</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>2026-01-29</td>
+      <td>Stream 1 — Highly Qualified</td>
+      <td>1</td>
+      <td>1094.0</td>
+      <td>782.0</td>
+    </tr>
+    <tr>
+      <td>2026-01-29</td>
+      <td>Stream 1 — Highly Qualified</td>
+      <td>2</td>
+      <td>NaN</td>
+      <td>674.0</td>
+    </tr>
+    <tr>
+      <td>2026-01-29</td>
+      <td>Stream 1 — Highly Qualified</td>
+      <td>3</td>
+      <td>NaN</td>
+      <td>737.0</td>
+    </tr>
+    <tr>
+      <td>2026-01-29</td>
+      <td>Stream 2 — Intermediate &amp; Manual</td>
+      <td>1</td>
+      <td>683.0</td>
+      <td>800.0</td>
+    </tr>
+    <tr>
+      <td>2026-01-29</td>
+      <td>Stream 2 — Intermediate &amp; Manual</td>
+      <td>2</td>
+      <td>NaN</td>
+      <td>609.0</td>
+    </tr>
+    <tr>
+      <td>2026-01-29</td>
+      <td>Stream 2 — Intermediate &amp; Manual</td>
+      <td>3</td>
+      <td>NaN</td>
+      <td>657.0</td>
+    </tr>
+    <tr>
+      <td>2026-01-29</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>1</td>
+      <td>750.0</td>
+      <td>781.0</td>
+    </tr>
+    <tr>
+      <td>2026-01-29</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>2</td>
+      <td>NaN</td>
+      <td>694.0</td>
+    </tr>
+    <tr>
+      <td>2026-01-29</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>3</td>
+      <td>NaN</td>
+      <td>546.0</td>
+    </tr>
+    <tr>
+      <td>2026-01-29</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>4</td>
+      <td>NaN</td>
+      <td>722.0</td>
+    </tr>
+    <tr>
+      <td>2026-01-29</td>
+      <td>Stream 3 — Regulated Professions</td>
+      <td>5</td>
+      <td>NaN</td>
+      <td>855.0</td>
+    </tr>
+    <tr>
+      <td>2026-01-29</td>
+      <td>Stream 4 — Exceptional Talent</td>
+      <td>1</td>
+      <td>20.0</td>
+      <td>NaN</td>
+    </tr>
+  </tbody>
+</table>
+
+
+        <footer>
+            <p>Data automatically updated daily via GitHub Actions. Source: <a href="https://www.quebec.ca/en/immigration/" style="color: #3b82f6;">quebec.ca immigration</a></p>
+        </footer>
+    </div>
+</body>
+</html>

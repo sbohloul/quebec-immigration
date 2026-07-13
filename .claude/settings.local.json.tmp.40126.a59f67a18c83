@@ -15,7 +15,10 @@
       "Bash(git init *)",
       "Bash(git config *)",
       "Bash(git add *)",
-      "Bash(git commit -m 'Initial commit: Quebec PSTQ dashboard with GitHub Pages automation *)"
+      "Bash(git commit -m 'Initial commit: Quebec PSTQ dashboard with GitHub Pages automation *)",
+      "Bash(mv .github/workflows/daily-update.yml /tmp/daily-update.yml)",
+      "Bash(git commit *)",
+      "Bash(mv /tmp/daily-update.yml .github/workflows/daily-update.yml)"
     ]
   }
 }
